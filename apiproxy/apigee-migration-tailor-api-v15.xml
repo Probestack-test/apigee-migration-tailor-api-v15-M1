@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<APIProxy revision="2" name="apigee-migration-tailor-api-v15">
+    <Basepaths>/v1/tailor-api-passthrough</Basepaths>
+    <ConfigurationVersion majorVersion="4" minorVersion="0"/>
+    <CreatedAt>1785335413554</CreatedAt>
+    <CreatedBy>prakat@financialdataexchange.org</CreatedBy>
+    <Description>Simple pass-through proxy</Description>
+    <DisplayName>tailor-api-v15</DisplayName>
+    <LastModifiedAt>1785335413554</LastModifiedAt>
+    <LastModifiedBy>prakat@financialdataexchange.org</LastModifiedBy>
+    <ManifestVersion>SHA-512:5bf95524e7120a102631aefd6301f879624bb38a15d5cff935a7c6fb9db2e0831420c68a432400e80dc0e9906e49f4d370b64f638ce6fd70cc2b3fac6f850e2e:us-east-1</ManifestVersion>
+    <Policies>
+        <Policy>Flow-Callout-1</Policy>
+    </Policies>
+    <ProxyEndpoints>
+        <ProxyEndpoint>default</ProxyEndpoint>
+    </ProxyEndpoints>
+    <Resources/>
+    <Spec></Spec>
+    <TargetServers/>
+    <TargetEndpoints>
+        <TargetEndpoint>default</TargetEndpoint>
+    </TargetEndpoints>
+</APIProxy>
