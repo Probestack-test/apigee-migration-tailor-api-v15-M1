@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<Manifest name="manifest">
+    <Policies>
+        <VersionInfo resourceName="Flow-Callout-1" version="SHA-512:5edf68e76174587beee824eb65f1a8be887c6464f9b97c2e55748573ff4267580a611bc6ab030992f455020e914917cbd07a6acc362a9465e048cfa711e17718"/>
+    </Policies>
+    <ProxyEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:30894f54f481f85b8980b6261aa38fba0462cc69f5576137d573a52b025e1f35e92eb0e9d1589f0e710f4ad1e0fed388b636f1a927a83212a880fde6b758320e"/>
+    </ProxyEndpoints>
+    <Resources/>
+    <SharedFlows/>
+    <TargetEndpoints>
+        <VersionInfo resourceName="default" version="SHA-512:189f529259b440f81ff586390378d7ab966efc489fb4e0437b5159b57209ebd8c984699780f3a55446f985a70b9b209fc19cfd4f4b3551257538d1c63254e15e"/>
+    </TargetEndpoints>
+</Manifest>
